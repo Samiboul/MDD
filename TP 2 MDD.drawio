@@ -1,0 +1,119 @@
+<mxfile host="65bd71144e">
+    <diagram name="MLD FormaPro" id="mld-formapro">
+        <mxGraphModel dx="1438" dy="825" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1200" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="tDomaine" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;DOMAINE&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;code_domaine&lt;/u&gt;&lt;br&gt;nom_domaine&lt;br&gt;description_domaine" vertex="1">
+                    <mxGeometry height="90" width="240" x="40" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tFormDom" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;FORMATION_DOMAINE&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;#code_formation&lt;/u&gt;&lt;br&gt;&lt;u&gt;#code_domaine&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="80" width="240" x="40" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="tSpecialite" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;SPECIALITE&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;id_specialite&lt;/u&gt;&lt;br&gt;nom_specialite" vertex="1">
+                    <mxGeometry height="80" width="240" x="40" y="270" as="geometry"/>
+                </mxCell>
+                <mxCell id="tFormSpec" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;FORMATEUR_SPECIALITE&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;#id_formateur&lt;/u&gt;&lt;br&gt;&lt;u&gt;#id_specialite&lt;/u&gt;" vertex="1">
+                    <mxGeometry height="80" width="240" x="40" y="380" as="geometry"/>
+                </mxCell>
+                <mxCell id="tFormation" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;FORMATION&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;code_formation&lt;/u&gt;&lt;br&gt;titre&lt;br&gt;description_courte&lt;br&gt;description_longue&lt;br&gt;niveau_requis&lt;br&gt;duree_heures&lt;br&gt;prix_ht&lt;br&gt;tva&lt;br&gt;prix_ttc&lt;br&gt;objectifs_pedagogiques&lt;br&gt;prerequis&lt;br&gt;langue&lt;br&gt;statut&lt;br&gt;date_creation&lt;br&gt;date_derniere_modification&lt;br&gt;#id_categorie" vertex="1">
+                    <mxGeometry height="290" width="240" x="600" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="tLecon" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;LECON&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;num_lecon&lt;/u&gt;&lt;br&gt;titre_lecon&lt;br&gt;type_contenu&lt;br&gt;contenu_texte&lt;br&gt;url_video&lt;br&gt;duree_minutes&lt;br&gt;ordre&lt;br&gt;#id_module" vertex="1">
+                    <mxGeometry height="160" width="240" x="600" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="tInscription" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;INSCRIPTION&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;num_inscription&lt;/u&gt;&lt;br&gt;date_inscription&lt;br&gt;statut_inscription&lt;br&gt;progression_pourcent&lt;br&gt;date_debut&lt;br&gt;date_fin_prevue&lt;br&gt;date_fin_reelle&lt;br&gt;note_finale&lt;br&gt;avis_texte&lt;br&gt;note_avis&lt;br&gt;#num_apprenant&lt;br&gt;#code_formation" vertex="1">
+                    <mxGeometry height="230" width="240" x="1180" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tPaiement" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;PAIEMENT&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;id_paiement&lt;/u&gt;&lt;br&gt;date_paiement&lt;br&gt;montant_paye&lt;br&gt;moyen_paiement&lt;br&gt;statut_paiement&lt;br&gt;reference_transaction&lt;br&gt;#num_inscription" vertex="1">
+                    <mxGeometry height="150" width="240" x="1180" y="640" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="tCategorie" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;startArrow=none;exitX=0;exitY=0.5;entryX=1;entryY=0.5;" target="tCategorie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="tFormSpec" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tFormateur">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="tFormSpec" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tSpecialite">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e4" edge="1" parent="1" source="tFormation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tCategorie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e5" edge="1" parent="1" source="tEnseigne" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tFormateur">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e6" edge="1" parent="1" source="tEnseigne" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tFormation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e7" edge="1" parent="1" source="tFormDom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tFormation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e8" edge="1" parent="1" source="tFormDom" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tDomaine">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e9" edge="1" parent="1" source="tModule" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tFormation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e10" edge="1" parent="1" source="tLecon" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tModule">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e11" edge="1" parent="1" source="tInscription" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tApprenant">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e12" edge="1" parent="1" source="tInscription" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tFormation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e13" edge="1" parent="1" source="tProgression" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tApprenant">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e14" edge="1" parent="1" source="tProgression" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tLecon">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1300.07" y="470.07"/>
+                            <mxPoint x="720.07" y="470.07"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e15" edge="1" parent="1" source="tCertificat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tApprenant">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e16" edge="1" parent="1" source="tCertificat" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tFormation">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1300.07" y="630.07"/>
+                            <mxPoint x="720.07" y="630.07"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="e17" edge="1" parent="1" source="tPaiement" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;" target="tInscription">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="tModule" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;MODULE&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;id_module&lt;/u&gt;&lt;br&gt;titre_module&lt;br&gt;description&lt;br&gt;ordre&lt;br&gt;duree_estimee_minutes&lt;br&gt;#code_formation" vertex="1">
+                    <mxGeometry height="130" width="240" x="600" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="tEnseigne" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#d5e8d4;strokeColor=#82b366;" value="&lt;b&gt;ENSEIGNE&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;#id_formateur&lt;/u&gt;&lt;br&gt;&lt;u&gt;#code_formation&lt;/u&gt;&lt;br&gt;date_affectation" vertex="1">
+                    <mxGeometry height="90" width="240" x="320" y="250" as="geometry"/>
+                </mxCell>
+                <mxCell id="tFormateur" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;FORMATEUR&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;id_formateur&lt;/u&gt;&lt;br&gt;nom&lt;br&gt;prenom&lt;br&gt;email&lt;br&gt;telephone&lt;br&gt;biographie&lt;br&gt;tarif_horaire&lt;br&gt;numero_siret&lt;br&gt;statut" vertex="1">
+                    <mxGeometry height="180" width="240" x="320" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tCategorie" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;CATEGORIE&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;id_categorie&lt;/u&gt;&lt;br&gt;nom_categorie&lt;br&gt;#id_categorie_parente" vertex="1">
+                    <mxGeometry height="90" width="240" x="600" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="tProgression" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;PROGRESSION&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;id_progression&lt;/u&gt;&lt;br&gt;date_consultation&lt;br&gt;temps_passe_minutes&lt;br&gt;statut_lecon&lt;br&gt;score_obtenu&lt;br&gt;#num_apprenant&lt;br&gt;#num_lecon" vertex="1">
+                    <mxGeometry height="150" width="240" x="1180" y="300" as="geometry"/>
+                </mxCell>
+                <mxCell id="tCertificat" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;CERTIFICAT&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;num_certificat&lt;/u&gt;&lt;br&gt;date_obtention&lt;br&gt;code_verification&lt;br&gt;fichier_pdf&lt;br&gt;#num_apprenant&lt;br&gt;#code_formation" vertex="1">
+                    <mxGeometry height="130" width="240" x="1180" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="tApprenant" parent="1" style="rounded=0;whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=8;spacingTop=6;fontSize=11;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;b&gt;APPRENANT&lt;/b&gt;&lt;hr size=&quot;1&quot;/&gt;&lt;u&gt;num_apprenant&lt;/u&gt;&lt;br&gt;nom&lt;br&gt;prenom&lt;br&gt;email&lt;br&gt;date_naissance&lt;br&gt;telephone&lt;br&gt;adresse&lt;br&gt;ville&lt;br&gt;code_postal&lt;br&gt;pays&lt;br&gt;date_inscription&lt;br&gt;statut" vertex="1">
+                    <mxGeometry height="230" width="240" x="900" y="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="Us1DiKvHGN2KjJaT5UrH-1" parent="1" style="text;whiteSpace=wrap;html=1;fontColor=#FF1919;labelBackgroundColor=light-dark(#5afe01, #ededed);fontSize=17;" value="&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;1.&lt;/strong&gt; Assoc ENSEIGNE devient une table associative ; c&#39;est du N:M (0,N — 1,N) avec une propriété date_affectation, donc obligé de faire une table. S_INSCRIT devient la table INSCRIPTION ; c&#39;est du N:M (0,N — 0,N) avec plein de propriétés. Pour la hiérarchie des catégories, auto-référence : #id_categorie_parente est une FK de CATEGORIE vers elle-même.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;2.&lt;/strong&gt; Oui, PK composées : FORMATION_DOMAINE (#code_formation, #code_domaine) et FORMATEUR_SPECIALITE (#id_formateur, #id_specialite), car ce sont des tables associatives pures. Clé artificielle possible : avantage c&#39;est 1 seule colonne avec des jointures plus simples, inconvénient faut rajouter un UNIQUE sur les 2 FK pour éviter les doublons plus une colonne en plus.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;3.&lt;/strong&gt; Insertion : avec specialites en liste on peut pas ajouter une spécialité proprement, ni créer un domaine sans formation. Modification : si la TVA change faut recalculer prix_ttc partout, donc incohérence possible. Suppression : supprimer la dernière formation d&#39;un domaine peut faire perdre le domaine.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;4.&lt;/strong&gt; Oui. progression_pourcent : ok de le garder, sinon faut parcourir toute la table PROGRESSION à chaque affichage, c&#39;est trop lourd. prix_ttc plus prix_ht : ok de garder les deux, ça évite le calcul et ça fige le prix pour la facture.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;5.&lt;/strong&gt; Pas 2 fois la même formation : UNIQUE(num_apprenant, code_formation) sur INSCRIPTION. Somme des durées des modules égale durée formation : pas possible en contrainte simple, donc trigger ou contrôle dans l&#39;appli. Certificat que si formation finie : trigger qui vérifie statut_inscription = &#39;terminee&#39;.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;6.&lt;/strong&gt; Formations d&#39;un domaine publiées en 2024 : index sur FORMATION_DOMAINE(code_domaine) plus FORMATION(statut, date_creation). Progression des apprenants d&#39;une formation : index sur INSCRIPTION(code_formation) plus les FK de PROGRESSION (num_apprenant, num_lecon).&lt;/p&gt;" vertex="1">
+                    <mxGeometry height="580" width="900" x="370" y="890" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

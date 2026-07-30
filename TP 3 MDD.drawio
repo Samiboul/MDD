@@ -1,0 +1,614 @@
+<mxfile host="65bd71144e">
+    <diagram name="Flux Niveau 0" id="flux0">
+        <mxGraphModel dx="1708" dy="980" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="900" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="sys" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14;arcSize=10;" value="&lt;b&gt;HOPITAL SANTEPLUS&lt;/b&gt;&lt;br&gt;(systeme)" vertex="1">
+                    <mxGeometry height="140" width="240" x="480" y="330" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_patient" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="PATIENT" vertex="1">
+                    <mxGeometry height="70" width="160" x="80" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_medtrait" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="MEDECIN TRAITANT" vertex="1">
+                    <mxGeometry height="70" width="180" x="900" y="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_ambu" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="AMBULANCIER" vertex="1">
+                    <mxGeometry height="70" width="160" x="60" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_mutuelle" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="MUTUELLE" vertex="1">
+                    <mxGeometry height="70" width="160" x="920" y="600" as="geometry"/>
+                </mxCell>
+                <mxCell id="a_autreetab" parent="1" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="AUTRE ETABLISSEMENT" vertex="1">
+                    <mxGeometry height="70" width="200" x="500" y="700" as="geometry"/>
+                </mxCell>
+                <mxCell id="f1" edge="1" parent="1" source="a_patient" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="sys" value="Demande de soins / Arrivee">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f2" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="a_patient" value="Documents de sortie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f3" edge="1" parent="1" source="a_medtrait" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="sys" value="Courrier d&#39;orientation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f4" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="a_medtrait" value="Courrier de sortie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f5" edge="1" parent="1" source="a_ambu" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="sys" value="Patient transporte + bilan">
+                    <mxGeometry relative="1" x="-0.0826" y="-5" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="f6" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="a_mutuelle" value="Facture / demande prise en charge">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f7" edge="1" parent="1" source="a_mutuelle" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="sys" value="Accord de prise en charge">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f8" edge="1" parent="1" source="a_autreetab" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="sys" value="Transfert patient + dossier">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="f9" edge="1" parent="1" source="sys" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" target="a_autreetab" value="Transfert patient + dossier">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="5T5hVmEgNsJYbhL3y3bh-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=#d79b00;fillColor=#ffe6cc;align=left;verticalAlign=middle;rounded=0;" value="&lt;br&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;1.&lt;/strong&gt; Les flux critiques sont ceux sans lesquels l&#39;hôpital tourne pas : l&#39;admission du patient, la transmission du dossier médical entre services, les prescriptions et résultats d&#39;examens, et le flux des urgences. Si un de ces flux casse, la prise en charge du patient est bloquée.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;2.&lt;/strong&gt; Beaucoup sont encore papier et pourraient être numérisés : le dossier patient, les prescriptions, les comptes-rendus d&#39;examens, les feuilles de soins et la facturation. Ça éviterait les pertes et les ressaisies.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;3.&lt;/strong&gt; Un flux qui pose problème c&#39;est la transmission du dossier papier entre services : c&#39;est lent et le dossier peut se perdre ou être incomplet. Amélioration : un dossier patient informatisé et partagé, accessible en temps réel par tous les services autorisés.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;Sur les MCT&lt;/strong&gt;&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt;4.&lt;/strong&gt;&lt;span style=&quot;color: rgb(63, 63, 63); background-color: transparent;&quot;&gt; Les synchronisations ET, c&#39;est quand une opération a besoin de plusieurs événements en même temps pour se lancer. Exemple : pour hospitaliser un patient, il faut à la fois l&#39;admission validée ET un lit disponible. Les deux sont obligatoires.&lt;/span&gt;&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;5.&lt;/strong&gt; Les synchronisations OU, c&#39;est quand un seul événement parmi plusieurs suffit. Exemple : une consultation peut démarrer suite à une prise de rendez-vous OU à une arrivée aux urgences. L&#39;un ou l&#39;autre déclenche.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;6.&lt;/strong&gt; Les événements temporels, c&#39;est ceux déclenchés par le temps et pas par une action : la fin d&#39;un délai de paiement, le rappel automatique d&#39;un rendez-vous la veille, ou la relance après X jours sans réponse.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;7.&lt;/strong&gt; Les cas d&#39;erreur se gèrent avec des règles d&#39;émission différentes selon le résultat. Une opération peut avoir deux sorties : « ok » et « erreur » (ex. paiement accepté ou refusé). Le cas d&#39;exception part alors vers une opération de traitement dédiée au lieu de continuer normalement.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;Sur les MOT&lt;/strong&gt;&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;8.&lt;/strong&gt; Les contraintes temporelles critiques sont celles liées aux urgences : la prise en charge doit se faire en quelques minutes. Aussi la disponibilité des résultats d&#39;examens avant une opération. Un retard là-dessus peut avoir des conséquences graves pour le patient.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;9.&lt;/strong&gt; Peuvent être automatisées : l&#39;attribution d&#39;un numéro de dossier, les rappels de rendez-vous, la vérification des lits disponibles, et le calcul de la facture. Ce sont des tâches répétitives sans décision humaine.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;10.&lt;/strong&gt; Les goulets d&#39;étranglement, c&#39;est là où tout le monde attend au même endroit : l&#39;accueil/admission aux heures de pointe, les examens (radio, labo) qui centralisent les demandes de tous les services, et la validation médicale s&#39;il y a peu de médecins dispo.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;Sur les cycles de vie&lt;/strong&gt;&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;11.&lt;/strong&gt; Les transitions irréversibles sont celles qu&#39;on peut pas annuler : un patient « sorti » ne revient pas à « hospitalisé » (il faut une nouvelle admission), une facture « payée » ne redevient pas « impayée », un dossier « archivé » ne se rouvre pas. C&#39;est irréversible parce que ça correspond à un acte définitif.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;12.&lt;/strong&gt; On peut les implémenter avec des triggers en base (qui vérifient et bloquent une transition interdite), ou dans l&#39;appli avec une machine à états qui autorise seulement les changements de statut prévus. Souvent on met les deux.&lt;/p&gt;&lt;p class=&quot;font-claude-response-body break-words whitespace-normal&quot; dir=&quot;ltr&quot;&gt;&lt;strong&gt;13.&lt;/strong&gt; Il faut des contrôles qui vérifient l&#39;état avant de changer : on autorise le passage à « payé » seulement si l&#39;état actuel est « facturé », etc. Concrètement une table ou une fonction qui liste les transitions autorisées, et on rejette tout ce qui n&#39;y est pas.&lt;/p&gt;&lt;div&gt;&lt;br/&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="600" width="1119" x="41" y="840" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Flux Niveau 1" id="flux1">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1000" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="d_patient" value="PATIENT" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="380" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_medtrait" value="MEDECIN TRAITANT" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+                    <mxGeometry x="1220" y="60" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_mutuelle" value="MUTUELLE" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" vertex="1" parent="1">
+                    <mxGeometry x="1220" y="780" width="140" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_admission" value="ADMISSION" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="240" y="380" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_urgences" value="URGENCES" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="480" y="380" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_consultation" value="CONSULTATION" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="720" y="380" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_labo" value="LABORATOIRE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="720" y="80" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_imagerie" value="IMAGERIE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="960" y="80" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_pharmacie" value="PHARMACIE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="720" y="680" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_hospit" value="HOSPITALISATION" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="960" y="380" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_bloc" value="BLOC OPERATOIRE" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="960" y="280" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="d_sortie" value="SORTIE / FACTURATION" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="960" y="600" width="200" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="g1" value="Identite / motif" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_patient" target="d_admission">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g2" value="Orientation service" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_admission" target="d_urgences">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g3" value="Dossier / triage" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_urgences" target="d_consultation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g4" value="Prescription analyse" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_consultation" target="d_labo">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g5" value="Resultat analyse" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_labo" target="d_consultation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g6" value="Prescription imagerie" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_consultation" target="d_imagerie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g7" value="Compte-rendu imagerie" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_imagerie" target="d_consultation">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g8" value="Prescription medicament" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_consultation" target="d_pharmacie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g9" value="Medicament prepare" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_pharmacie" target="d_hospit">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g10" value="Decision hospitalisation" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_consultation" target="d_hospit">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g11" value="Demande intervention" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_hospit" target="d_bloc">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g12" value="Compte-rendu operatoire" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_bloc" target="d_hospit">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g13" value="Decision de sortie" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_hospit" target="d_sortie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g14" value="Facture" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_sortie" target="d_mutuelle">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g15" value="Documents de sortie" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_sortie" target="d_patient">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="g16" value="Courrier de sortie" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="d_sortie" target="d_medtrait">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="MCT Gerer Urgence" id="mct_urgence">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1400" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="u_e1" value="Arrivee spontanee&#xa;(externe)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="200" y="40" width="180" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_e2" value="Arrivee par ambulance&#xa;(externe)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="460" y="40" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_sync1" value="OU" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;fontColor=#ffffff;fontSize=10;" vertex="1" parent="1">
+                    <mxGeometry x="360" y="110" width="60" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_op1" value="&lt;b&gt;Enregistrer et orienter le patient&lt;/b&gt;&lt;br&gt;(creer/verifier dossier, n° sejour)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="260" y="150" width="300" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_r1" value="Patient enregistre" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="310" y="250" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_op2" value="&lt;b&gt;Trier le patient&lt;/b&gt;&lt;br&gt;(evaluer gravite, niveau P1 a P5)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="260" y="330" width="300" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_r2" value="Patient trie (niveau Pn)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="430" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_op3" value="&lt;b&gt;Decider de la prise en charge&lt;/b&gt;&lt;br&gt;&lt;i&gt;Regle 1: urgence non justifiee -&gt; reorientation&lt;br&gt;Regle 2: sinon -&gt; prise en charge&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="260" y="510" width="300" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_r3a" value="Patient reoriente&#xa;(FIN)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="80" y="640" width="200" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_r3b" value="Patient pris en charge" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="400" y="640" width="220" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_op4" value="&lt;b&gt;Examiner le patient&lt;/b&gt;&lt;br&gt;(consultation medicale)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="370" y="740" width="300" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_r4" value="Patient examine" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="420" y="840" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_op5" value="&lt;b&gt;Prescrire des examens complementaires&lt;/b&gt;&lt;br&gt;&lt;i&gt;Regle: si necessaire&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="370" y="920" width="300" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_r5" value="Examens prescrits" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="420" y="1020" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_op6" value="&lt;b&gt;Realiser et transmettre les resultats des examens&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="370" y="1100" width="300" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_r6" value="Resultats recus" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="420" y="1200" width="200" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_sync2" value="ET/OU" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;fontColor=#ffffff;fontSize=10;" vertex="1" parent="1">
+                    <mxGeometry x="480" y="1270" width="80" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_op7" value="&lt;b&gt;Decider hospitalisation ou sortie&lt;/b&gt;&lt;br&gt;&lt;i&gt;Regle 1: etat necessite surveillance -&gt; hospitalisation&lt;br&gt;Regle 2: sinon -&gt; sortie&lt;/i&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="370" y="1310" width="300" height="90" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_rf1" value="Decision d&#39;hospitalisation&#xa;(FIN)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="200" y="1440" width="260" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="u_rf2" value="Decision de sortie&#xa;(FIN)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="500" y="1440" width="260" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue1" style="html=1;endArrow=none;" edge="1" parent="1" source="u_e1" target="u_sync1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue2" style="html=1;endArrow=none;" edge="1" parent="1" source="u_e2" target="u_sync1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue3" style="html=1;endArrow=block;" edge="1" parent="1" source="u_sync1" target="u_op1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue4" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op1" target="u_r1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue5" style="html=1;endArrow=block;" edge="1" parent="1" source="u_r1" target="u_op2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue6" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op2" target="u_r2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue7" style="html=1;endArrow=block;" edge="1" parent="1" source="u_r2" target="u_op3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue8" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op3" target="u_r3a">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue9" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op3" target="u_r3b">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue10" style="html=1;endArrow=block;" edge="1" parent="1" source="u_r3b" target="u_op4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue11" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op4" target="u_r4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue12" style="html=1;endArrow=block;" edge="1" parent="1" source="u_r4" target="u_op5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue13" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op5" target="u_r5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue14" style="html=1;endArrow=block;" edge="1" parent="1" source="u_r5" target="u_op6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue15" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op6" target="u_r6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue16" style="html=1;endArrow=none;" edge="1" parent="1" source="u_r4" target="u_sync2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue17" style="html=1;endArrow=none;" edge="1" parent="1" source="u_r6" target="u_sync2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue18" style="html=1;endArrow=block;" edge="1" parent="1" source="u_sync2" target="u_op7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue19" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op7" target="u_rf1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ue20" style="html=1;endArrow=block;" edge="1" parent="1" source="u_op7" target="u_rf2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="MCT Examen Imagerie" id="mct_imagerie">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="900" pageHeight="1400" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="i_e1" value="Examen prescrit&#xa;(venant de la consultation)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="30" width="280" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_op1" value="&lt;b&gt;Verifier disponibilite appareil et technicien&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="290" y="110" width="300" height="70" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_r1" value="Disponibilite verifiee" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="210" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_op2" value="&lt;b&gt;Planifier le rendez-vous&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="290" y="290" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_r2" value="RDV planifie" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="380" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_op3" value="&lt;b&gt;Convoquer le patient&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="290" y="460" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_r3" value="Patient convoque" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="550" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_etemp" value="Jour du RDV&#xa;(evenement temporel)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="620" y="550" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_sync1" value="ET" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#000000;fontColor=#ffffff;fontSize=10;" vertex="1" parent="1">
+                    <mxGeometry x="410" y="630" width="60" height="16" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_op4" value="&lt;b&gt;Realiser l&#39;examen&lt;/b&gt;&lt;br&gt;(technicien)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="290" y="670" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_r4" value="Examen realise" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="750" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_op5" value="&lt;b&gt;Interpreter les images&lt;/b&gt;&lt;br&gt;(medecin radiologue)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="290" y="830" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_r5" value="Examen interprete" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="920" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_op6" value="&lt;b&gt;Rediger le compte-rendu&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="290" y="1000" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_r6" value="Compte-rendu redige" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="1090" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_op7" value="&lt;b&gt;Transmettre le resultat au prescripteur&lt;/b&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" vertex="1" parent="1">
+                    <mxGeometry x="290" y="1170" width="300" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="i_rf" value="Resultat transmis&#xa;(FIN)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;arcSize=40;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="330" y="1260" width="220" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie1" style="html=1;endArrow=block;" edge="1" parent="1" source="i_e1" target="i_op1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie2" style="html=1;endArrow=block;" edge="1" parent="1" source="i_op1" target="i_r1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie3" style="html=1;endArrow=block;" edge="1" parent="1" source="i_r1" target="i_op2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie4" style="html=1;endArrow=block;" edge="1" parent="1" source="i_op2" target="i_r2">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie5" style="html=1;endArrow=block;" edge="1" parent="1" source="i_r2" target="i_op3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie6" style="html=1;endArrow=block;" edge="1" parent="1" source="i_op3" target="i_r3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie7" style="html=1;endArrow=none;" edge="1" parent="1" source="i_r3" target="i_sync1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie8" style="html=1;endArrow=none;" edge="1" parent="1" source="i_etemp" target="i_sync1">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie9" style="html=1;endArrow=block;" edge="1" parent="1" source="i_sync1" target="i_op4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie10" style="html=1;endArrow=block;" edge="1" parent="1" source="i_op4" target="i_r4">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie11" style="html=1;endArrow=block;" edge="1" parent="1" source="i_r4" target="i_op5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie12" style="html=1;endArrow=block;" edge="1" parent="1" source="i_op5" target="i_r5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie13" style="html=1;endArrow=block;" edge="1" parent="1" source="i_r5" target="i_op6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie14" style="html=1;endArrow=block;" edge="1" parent="1" source="i_op6" target="i_r6">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie15" style="html=1;endArrow=block;" edge="1" parent="1" source="i_r6" target="i_op7">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ie16" style="html=1;endArrow=block;" edge="1" parent="1" source="i_op7" target="i_rf">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="MOT Gerer Urgence" id="mot_urgence">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="700" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <!-- Header -->
+                <mxCell id="h0" value="Operation" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6c8ebf;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="40" width="260" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="h1" value="Qui (poste de travail)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6c8ebf;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="40" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="h2" value="Ou (unite)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6c8ebf;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="40" width="220" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="h3" value="Quand (delai)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6c8ebf;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="40" width="240" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="h4" value="Comment" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#6c8ebf;fontColor=#ffffff;fontStyle=1;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="40" width="260" height="40" as="geometry"/>
+                </mxCell>
+                <!-- Ligne 1 -->
+                <mxCell id="r1c0" value="Enregistrer et orienter le patient" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="80" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1c1" value="Agent d&#39;admission / infirmier d&#39;accueil" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="80" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1c2" value="Urgences - Accueil" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="80" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1c3" value="Immediat" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="80" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r1c4" value="Assiste (logiciel admission)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="80" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <!-- Ligne 2 -->
+                <mxCell id="r2c0" value="Trier le patient" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="130" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2c1" value="Infirmiere Organisatrice de l&#39;Accueil (IOA)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="130" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2c2" value="Urgences - Salle de tri" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="130" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2c3" value="Immediat (moins de 10 min)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="130" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r2c4" value="Assiste (grille de triage informatisee)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="130" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <!-- Ligne 3 -->
+                <mxCell id="r3c0" value="Decider de la prise en charge" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="180" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r3c1" value="IOA / medecin urgentiste" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="180" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r3c2" value="Urgences" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="180" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r3c3" value="Immediat" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="180" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r3c4" value="Manuel" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="180" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <!-- Ligne 4 -->
+                <mxCell id="r4c0" value="Examiner le patient" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="230" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4c1" value="Medecin urgentiste" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="230" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4c2" value="Urgences - Box de consultation" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="230" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4c3" value="Selon priorite (P1: immediat, P5: jusqu&#39;a 4h)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="230" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r4c4" value="Manuel" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="230" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <!-- Ligne 5 -->
+                <mxCell id="r5c0" value="Prescrire des examens complementaires" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="280" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r5c1" value="Medecin urgentiste" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="280" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r5c2" value="Urgences" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="280" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r5c3" value="Immediat apres examen" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="280" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r5c4" value="Assiste (logiciel de prescription)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="280" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <!-- Ligne 6 -->
+                <mxCell id="r6c0" value="Realiser et transmettre resultats examens" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="330" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r6c1" value="Technicien labo / radiologue" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="330" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r6c2" value="Laboratoire / Imagerie" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="330" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r6c3" value="Sous 30 min a 2h selon urgence" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="330" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r6c4" value="Assiste / automatique (transmission resultats)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="330" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <!-- Ligne 7 -->
+                <mxCell id="r7c0" value="Decider hospitalisation ou sortie" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="380" width="260" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r7c1" value="Medecin urgentiste" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="300" y="380" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r7c2" value="Urgences" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="520" y="380" width="220" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r7c3" value="Immediat apres resultats" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="740" y="380" width="240" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="r7c4" value="Manuel" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#f5f5f5;" vertex="1" parent="1">
+                    <mxGeometry x="980" y="380" width="260" height="50" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Cycle de vie SEJOUR" id="cdv_sejour">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="400" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="s_init" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+                    <mxGeometry x="40" y="140" width="20" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_admis" value="Admis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="140" y="120" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_encours" value="En_cours" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="380" y="120" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_sorti" value="Sorti" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="640" y="30" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_transfere" value="Transfere" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="640" y="120" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="s_deces" value="Deces" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="640" y="210" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="se1" value="Admission validee" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="s_init" target="s_admis">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="se2" value="Prise en charge effective" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="s_admis" target="s_encours">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="se3" value="Decision de sortie validee" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="s_encours" target="s_sorti">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="se4" value="Decision de transfert" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="s_encours" target="s_transfere">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="se5" value="Deces du patient" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="s_encours" target="s_deces">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+    <diagram name="Cycle de vie EXAMEN" id="cdv_examen">
+        <mxGraphModel dx="1600" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1300" pageHeight="450" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="e_init" value="" style="ellipse;whiteSpace=wrap;html=1;fillColor=#000000;strokeColor=#000000;" vertex="1" parent="1">
+                    <mxGeometry x="20" y="140" width="20" height="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_prescrit" value="Prescrit" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="100" y="120" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_planifie" value="Planifie" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="340" y="120" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_realise" value="Realise" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="580" y="120" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_interprete" value="Interprete" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" vertex="1" parent="1">
+                    <mxGeometry x="820" y="120" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_transmis" value="Resultat_transmis" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="1060" y="120" width="180" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="e_annule" value="Annule" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="340" y="280" width="160" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="ee1" value="Prescription enregistree" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="e_init" target="e_prescrit">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ee2" value="RDV fixe" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="e_prescrit" target="e_planifie">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ee3" value="Annulation prescription" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="e_prescrit" target="e_annule">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ee4" value="Examen realise" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="e_planifie" target="e_realise">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ee5" value="Annulation avant realisation" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="e_planifie" target="e_annule">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ee6" value="Interpretation par medecin" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="e_realise" target="e_interprete">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="ee7" value="Compte-rendu transmis" style="html=1;endArrow=block;fontSize=10;" edge="1" parent="1" source="e_interprete" target="e_transmis">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
